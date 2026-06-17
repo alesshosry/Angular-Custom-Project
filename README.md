@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AngularCustomProject
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.27.
@@ -63,3 +64,7 @@ For more information on using the Angular CLI, including detailed command refere
 # Remote README (from https://github.com/alesshosry/Angular-Custom-Project)
 
 This is a customised project. I've done it because based on it I will start building a metamodel for Angular in Moose. And also of course I will be updating it step by step
+=======
+# Angular-Custom-Project
+This is a customised project. I've done it because based on it I will start building a metamodel for Angular in Moose. And also of course I will be updating it step by step 
+>>>>>>> origin/main

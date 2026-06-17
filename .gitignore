@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # See https://docs.github.com/get-started/getting-started-with-git/ignoring-files for more about ignoring files.
 
 # Compiled output
@@ -42,6 +43,8 @@ testem.log
 Thumbs.db
 
 # Merged entries from remote https://github.com/alesshosry/Angular-Custom-Project.git
+=======
+>>>>>>> origin/main
 # Angular specific
 /dist/
 /out-tsc/
