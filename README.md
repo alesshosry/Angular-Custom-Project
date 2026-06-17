@@ -57,3 +57,9 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+---
+
+# Remote README (from https://github.com/alesshosry/Angular-Custom-Project)
+
+This is a customised project. I've done it because based on it I will start building a metamodel for Angular in Moose. And also of course I will be updating it step by step
